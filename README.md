@@ -238,7 +238,6 @@ systemctl list-units --type=service
 
 # TODO
 
-* [ ] Remove audiomuse ai port access for database and AI
 * [ ] Connection back to PC (Samba?)
 * [ ] Add monitoring
 * [ ] Harden SSH
@@ -264,3 +263,4 @@ systemctl list-units --type=service
 | 2026-06-16 | Add rsync                                                                    |
 | 2026-08-15 | Add Maloja                                                                   |
 | 2026-08-29 | Add Multi Scrobbler and Explo                                                |
+| 2026-08-29 | Remove audiomuse ai port access for database and AI                          |
